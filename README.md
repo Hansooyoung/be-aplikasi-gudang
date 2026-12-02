@@ -1,27 +1,34 @@
-# Backend Inventaris & Peminjaman Barang Sekolah (Laravel 10)
+# School Equipment Inventory & Lending Backend (Laravel 10)
 
-Backend API berbasis **Laravel 10** untuk mencatat inventaris barang sekolah serta mengelola proses peminjaman dan pengembalian oleh siswa. Repositori ini merupakan pasangan backend dari [`fe-aplikasi-gudang`](https://github.com/Hansooyoung/fe-aplikasi-gudang).
+A **Laravel 10** REST API backend for managing school equipment inventory and tracking student borrowing and return workflows. Paired with the Vue.js frontend in [`fe-aplikasi-gudang`](https://github.com/Hansooyoung/fe-aplikasi-gudang).
 
-## Modul Utama
+## Core Modules
 
-- **Autentikasi:** Pengelolaan akses pengguna melalui `AuthController`.
-- **Inventaris & Vendor:** Pengelolaan barang inventaris, jenis barang, dan data vendor.
-- **Data Sekolah:** Pengelolaan data jurusan, kelas, dan siswa.
-- **Sirkulasi Barang:** Pencatatan peminjaman dan pengembalian barang inventaris.
+- **Authentication:** User authentication and access handling (`AuthController`).
+- **Inventory & Vendors:** Equipment inventory (`BarangInventaris`), item categories (`JenisBarang`), and vendor records.
+- **School Directory:** Department (`Jurusan`), class (`Kelas`), and student (`Siswa`) data management.
+- **Circulation Logs:** Borrowing (`Peminjaman`) and return (`Pengembalian`) transaction endpoints.
 
-## Cara Menjalankan
+## Quick Start
 
 ```bash
-# 1. Pasang dependensi PHP
+# 1. Install PHP dependencies
 composer install
 
-# 2. Salin konfigurasi lingkungan & buat key aplikasi
+# 2. Configure environment and app key
 cp .env.example .env
 php artisan key:generate
 
-# 3. Sesuaikan koneksi database di .env, lalu jalankan migrasi
+# 3. Update database settings in .env, then run migrations
 php artisan migrate
 
-# 4. Jalankan server lokal
+# 4. Start the local server
 php artisan serve
 ```
+
+<details>
+<summary>Ringkasan Bahasa Indonesia</summary>
+
+Backend API Laravel 10 untuk pencatatan inventaris barang sekolah serta pengelolaan peminjaman dan pengembalian oleh siswa. Pasangan dari frontend [`fe-aplikasi-gudang`](https://github.com/Hansooyoung/fe-aplikasi-gudang).
+
+</details>
